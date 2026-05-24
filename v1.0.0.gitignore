@@ -1,0 +1,42 @@
+# Sensitive data
+data.json
+*.key
+.env
+.env.local
+
+# Obsidian
+.obsidian/
+
+# Node.js
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs (keep main.js for release)
+src/
+*.ts
+!main.js
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.temp
+ai_extractor_result_*.json

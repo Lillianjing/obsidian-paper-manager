@@ -1,0 +1,11 @@
+{
+  "id": "obsidian-paper-manager",
+  "name": "Paper Manager",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "AI-powered PDF paper management for researchers. Extracts metadata, generates summaries, and organizes highlights using LLMs.",
+  "author": "Lillianjing",
+  "authorUrl": "https://github.com/Lillianjing",
+  "fundingUrl": "",
+  "isDesktopOnly": true
+}
