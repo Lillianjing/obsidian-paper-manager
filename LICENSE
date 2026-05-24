@@ -1,16 +1,36 @@
-MIT License
+Custom License for obsidian-paper-manager
 
 Copyright (c) 2025 Lillianjing
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+in the Software for personal, educational, and non-commercial purposes only,
+subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. NON-COMMERCIAL USE ONLY
+   This software may not be used for commercial purposes without explicit 
+   written permission from the copyright holder. Commercial use includes, 
+   but is not limited to:
+   - Selling the software or derivatives
+   - Using the software in a commercial product or service
+   - Using the software to generate revenue
+   - Bundling the software with commercial offerings
+
+2. ATTRIBUTION
+   The above copyright notice and this permission notice shall be included 
+   in all copies or substantial portions of the Software.
+
+3. MODIFICATION AND DISTRIBUTION
+   You may modify and distribute the Software for non-commercial purposes,
+   provided that:
+   - The original copyright notice is retained
+   - This license terms are included
+   - Any modifications are clearly documented
+
+4. COMMERCIAL USE INQUIRIES
+   For commercial use licensing, please contact:
+   - GitHub: https://github.com/Lillianjing
+   - Or open an issue on the repository
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
